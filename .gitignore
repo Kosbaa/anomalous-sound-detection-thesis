@@ -1,5 +1,28 @@
+# Python
 .venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Audio datasets (download separately via data_download_*.sh scripts)
+data/
+
+# Trained model weights and score distributions (large binary files)
+# Already excluded by models/saved_model/.gitignore and models/checkpoint/.gitignore,
+# but listed here as a safety net.
+*.pth
+*.pickle
+
+# Experiment logs and result CSVs (already excluded by nested .gitignore files)
+# baseline.log is a local run log, not part of the project
 baseline.log
+
+# Secrets / environment files
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
